@@ -74,7 +74,7 @@ in_game = False
 in_settings = False
 main_menu = True
 clock = time.Clock()
-FPS = 60
+FPS = 61
 font.init()
 main_font = font.Font(None, 48)
 score_font = font.Font(None, 56)
