@@ -81,6 +81,10 @@ score_font = font.Font(None, 56)
 pL_lose = main_font.render('ИГРОК СЛЕВА ПРОИГРАЛ!', True, (200, 0, 0))
 pR_lose = main_font.render('ИГРОК СПРАВА ПРОИГРАЛ!', True, (200, 0, 0))
 
+#Текст с названием игры в главное меню
+title_font = font.Font(None, 96)
+title_text = title_font.render('PING-PONG', True, (0, 255, 0))
+
 #Подключение звука
 mixer.init()
 hit_sound = mixer.Sound('hit_the_ball.mp3')
@@ -288,6 +292,7 @@ while game:
 
     elif main_menu:
         window.fill(win_background)
+        window.blit(title_text, (win_width * 0.38, 10))
         if in_game:
             btn_start.set_text('Продолжить игру', 30)
             btn_start.draw(15, 40)
